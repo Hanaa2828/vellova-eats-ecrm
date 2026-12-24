@@ -4,31 +4,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Vellova Eats') - e-CRM</title>
+    <title>@yield('title', 'Vellova Eats') — Es Pisang Ijo Jogja</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <style>
+        :root {
+            --pandan: #164a32;
+            --pandan-hover: #0f3624;
+            --cream: #fbf8f3;
+            --sirup: #c83e4d;
+        }
+
         body {
-            background-color: #f6faf7;
+            background-color: var(--cream);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #24211e;
+        }
+
+        h1,
+        h2,
+        h3,
+        .navbar-brand,
+        .font-display {
+            font-family: 'Fraunces', serif;
         }
 
         .bg-vellova {
-            background-color: #1f6f43;
+            background-color: var(--pandan);
         }
 
         .btn-vellova {
-            background-color: #1f6f43;
+            background-color: var(--pandan);
             color: #fff;
+            border-radius: .65rem;
+            border: none;
         }
 
         .btn-vellova:hover {
-            background-color: #185835;
+            background-color: var(--pandan-hover);
             color: #fff;
         }
 
         .hero-box {
-            background: linear-gradient(135deg, #1f6f43, #2e9a5d);
+            background: linear-gradient(120deg, #164a32 0%, #1e6243 60%, #267852 100%);
             color: #fff;
+            border-radius: 1.25rem;
+            overflow: hidden;
+        }
+
+        .menu-card {
+            border: 1px solid #ece5d8;
             border-radius: 1rem;
+            overflow: hidden;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(22, 74, 50, .10) !important;
+        }
+
+        .menu-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .promo-strip {
+            background: #fff5f6;
+            border: 1px solid #f2cfd3;
+            border-left: 4px solid var(--sirup);
+            border-radius: .75rem;
         }
     </style>
 </head>

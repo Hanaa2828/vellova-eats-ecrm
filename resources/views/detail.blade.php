@@ -5,6 +5,8 @@
     <div class="row g-4">
         <div class="col-lg-7">
             <div class="card shadow-sm border-0 p-4 h-100">
+                <img src="{{ asset($product->image ?? 'images/original.jpg') }}" alt="{{ $product->name }}"
+                    style="width: 100%; height: 300px; object-fit: cover; border-radius: .85rem; margin-bottom: 1rem;">
                 <div class="mb-2">
                     @if($product->is_new_menu)<span class="badge bg-warning text-dark">Menu Baru</span>@endif
                     <span class="badge bg-success">{{ $product->is_available ? 'Tersedia' : 'Habis' }}</span>
@@ -16,7 +18,7 @@
 
                 @if($product->price == 18000)
                     <div class="alert alert-warning mt-3 mb-0">
-                        <strong>Rekomendasi (Cross-selling):</strong> Tambah topping <strong>es krim</strong> atau
+                        <strong>Biar makin mantap:</strong> Tambah topping <strong>es krim</strong> atau
                         <strong>durian</strong> hanya <strong>Rp5.000</strong> (total jadi Rp23.000)!
                     </div>
                 @elseif($recommendation)

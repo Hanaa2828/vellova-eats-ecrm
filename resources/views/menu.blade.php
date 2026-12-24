@@ -9,7 +9,8 @@
 <div class="row g-3">
     @foreach($products as $item)
     <div class="col-md-6 col-lg-3">
-        <div class="card h-100 shadow-sm border-0">
+        <div class="card h-100 shadow-sm border-0 menu-card">
+            <img src="{{ asset($item->image ?? 'images/original.jpg') }}" class="menu-img" alt="{{ $item->name }}">
             <div class="card-body d-flex flex-column">
                 <div class="mb-2">
                     @if($item->is_new_menu)
